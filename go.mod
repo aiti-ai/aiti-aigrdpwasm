@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	github.com/lunixbochs/struc v0.0.0-20200707160740-784aaebc1d40 // indirect
+	github.com/lunixbochs/struc v0.0.0-20241101090106-8d528fa2c543 // indirect
 	golang.org/x/crypto v0.60.0 // indirect
 )
 
