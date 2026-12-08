@@ -63,7 +63,7 @@ jobs:
       # static/main.wasm is gitignored (built artifact), so npm pack can only
       # ship it if CI builds it first — the Pack gate below would otherwise find
       # an empty tarball member. Recipe mirrors the Makefile (make wasm_exec wasm).
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
 
