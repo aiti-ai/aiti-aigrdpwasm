@@ -9,7 +9,7 @@ require (
 
 require (
 	github.com/lunixbochs/struc v0.0.0-20241101090106-8d528fa2c543 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 )
 
 // Local vendor fork: fix the codecPlanar constant (0x0004 -> 0x000A), otherwise xrdp planar frames (codecId=0x0A) cannot be decoded -> black screen
